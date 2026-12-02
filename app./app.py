@@ -4,7 +4,7 @@ import json
 import os
 
 # 1. 페이지 기본 설정
-st.set_page_config(page_title="취향 저격 애니 캐릭터 추천소", page_icon="✨", layout="wide")
+st.set_page_config(page_title="취향 저격 캐릭터 추천소", page_icon="✨", layout="wide")
 
 # 2. 직접 선별한 캐릭터 데이터베이스 (여기에 원하는 캐릭터와 이미지 경로를 추가하세요!)
 CHARACTER_DB = [
