@@ -11,21 +11,21 @@ CHARACTER_DB = [
     {
         "id": "reze",
         "name": "레제 (체인소 맨)",
-        "image": "images/reze.png",
+        "image": "images/reze.png.jpg",
         "tags": "신비로움, 장난기, 치명적, 다크 판타지, 반전 매력, 숏컷, 보라색 눈",
         "desc": "평소에는 카페에서 일하는 다정하고 장난기 많은 소녀지만, 사실은 강력한 폭탄의 악마라는 반전을 가진 캐릭터입니다."
     },
     {
         "id": "pikachu",
         "name": "피카츄 (포켓몬스터)",
-        "image": "images/pikachu.png",
+        "image": "images/pikachu.pngjpg",
         "tags": "귀여움, 활발함, 의리, 모험, 노란색, 힐링, 동물형, 파트너",
         "desc": "언제나 주인공 곁을 지키는 최고의 파트너로, 밝고 긍정적인 에너지를 주는 귀엽고 듬직한 캐릭터입니다."
     },
     {
         "id": "gojo",
         "name": "마키마 (체인소 맨)",
-        "image": "images/makima.png",
+        "image": "images/makima.png.jpg",
         "tags": "최강자, 능글맞음, 빨간 머리, 매력적인 눈, 현대 판타지",
         "desc": "직장 상사, 지배의 악마."
     }
